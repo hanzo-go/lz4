@@ -1,14 +1,8 @@
 module github.com/pierrec/lz4/v4/fuzz
 
-go 1.26.5
+go 1.27.1
 
-require (
-	github.com/dvyukov/go-fuzz v0.0.0-20201115201419-0701ec3cea76
-	github.com/elazarl/go-bindata-assetfs v1.0.1 // indirect
-	hanzo.ai/lz4/v4 v4.1.22
-	github.com/stephens2424/writerset v1.0.2 // indirect
-	golang.org/x/tools v0.0.0-20201116002733-ac45abd4c88c // indirect
-)
+require hanzo.ai/lz4/v4 v4.1.22
 
 // Fuzz the working tree, not the published release.
 replace hanzo.ai/lz4/v4 => ../

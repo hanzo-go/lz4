@@ -1,4 +1,5 @@
-//+build ignore
+//go:build ignore
+// +build ignore
 
 package main
 
@@ -9,9 +10,9 @@ import (
 	"log"
 	"os"
 
-	"hanzo.ai/lz4/v4/internal/lz4block"
 	"github.com/pierrec/packer"
 	"golang.org/x/tools/imports"
+	"hanzo.ai/lz4/v4/internal/lz4block"
 )
 
 type DescriptorFlags struct {
